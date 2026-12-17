@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">NEXUS Mobile</string>
+    <string name="nexus_accessibility_description">Allows NEXUS to inspect visible interface elements and perform requested taps, swipes and text entry. The service only runs after you enable it in Android Settings.</string>
+</resources>
